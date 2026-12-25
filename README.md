@@ -1,17 +1,36 @@
-
 <div align="center">
-  <a href="#">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=25&pause=1000&color=d9dbd9&center=true&width=435&lines=AI+and+Math+Enthusiast;Interdisciplinary+Learner;Lifelong+Learner" alt="Typing SVG" />
-  </a>
 
-  <br>
-  <p>
-    <a href="#"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
-    <a href="https://go.dev/"><img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go"></a>
-    <a href="#"><img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim"></a>
-  </p>
+# Imam Putra
+
+**Software & Data Engineer**
+
+Building business systems, data pipelines, and AI-assisted tooling.
+
+`TypeScript` · `Python` · `Go` · `SQL` · `Frappe/ERPNext` · `NixOS` · `Neovim`
 
 </div>
+
+---
+
+### About
+
+I build and maintain software for operational teams: backend services, ERP
+workflows, ETL pipelines, and analytics that support day-to-day decisions.
+
+My background is interdisciplinary, spanning philosophy, econometrics, and
+public policy. That mix shapes my approach to engineering: define the problem
+clearly, measure what matters, and keep systems maintainable.
+
+### Current focus
+
+- **Business systems**: ERP customization and workflow automation
+- **Data engineering**: ETL, data marts, and BI reporting
+- **Applied AI**: agents, developer tooling, and statistical modeling
+
+### Coding activity
+
+Updated automatically.
+
 <!--START_SECTION:waka-->
 
 ```txt
@@ -30,3 +49,8 @@ gitignore    0 secs                ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 ```
 
 <!--END_SECTION:waka-->
+
+### Writing
+
+Notes and essays on technology, economics, and society:
+[imamputra.vercel.app](https://imamputra.vercel.app)
