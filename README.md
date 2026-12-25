@@ -6,7 +6,16 @@
 
 Building business systems, data pipelines, and AI-assisted tooling.
 
-`TypeScript` · `Python` · `Go` · `SQL` · `Frappe/ERPNext` · `NixOS` · `Neovim`
+<p>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-111827?style=flat-square&logo=go&logoColor=white" alt="Go"></a>
+  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-111827?style=flat-square&logo=rust&logoColor=white" alt="Rust"></a>
+  <img src="https://img.shields.io/badge/SQL-111827?style=flat-square" alt="SQL">
+  <a href="https://superset.apache.org/"><img src="https://img.shields.io/badge/Superset-111827?style=flat-square&logo=apachesuperset&logoColor=white" alt="Apache Superset"></a>
+  <a href="https://nixos.org/"><img src="https://img.shields.io/badge/NixOS-111827?style=flat-square&logo=nixos&logoColor=white" alt="NixOS"></a>
+  <a href="https://neovim.io/"><img src="https://img.shields.io/badge/Neovim-111827?style=flat-square&logo=neovim&logoColor=white" alt="Neovim"></a>
+</p>
 
 </div>
 
