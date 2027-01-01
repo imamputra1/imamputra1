@@ -38,8 +38,7 @@ clearly, measure what matters, and keep systems maintainable.
 
 ### Coding activity
 
-Updated automatically.
-
+Realtime activity.
 <!--START_SECTION:waka-->
 
 ```txt
